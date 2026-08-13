@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/rex
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8180/realms/rex
+          jwk-set-uri: http://keycloak:8080/realms/rex/protocol/openid-connect/certs
